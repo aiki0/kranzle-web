@@ -1,0 +1,37 @@
+2:"$Sreact.fragment"
+3:"/kranzle-web/_next/static/chunks/0s4urlmi5igst.js"
+4:"/kranzle-web/_next/static/chunks/1kqzushhmkikb.js"
+5:"/kranzle-web/_next/static/chunks/0a5obmtacgwd9.js"
+6:"/kranzle-web/_next/static/chunks/0bxvopkf2eioi.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+f:"/kranzle-web/_next/static/chunks/27-nz5z9jp9f3.js"
+10:"/kranzle-web/_next/static/chunks/2jwmqxh459e5y.js"
+11:I[43494,["$3","$4","$5","$6","$f","$10"],"Reveal"]
+12:I[22016,["$3","$4","$5","$6","$f","$10"],""]
+13:I[5014,["$3","$4","$5","$6","$f","$10"],"default"]
+14:I[43494,["$3","$4","$5","$6","$f","$10"],"SplitText"]
+15:I[44425,["$3","$4","$5","$6","$f","$10"],"default"]
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5","$6"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5","$6"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[27201,["$3","$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"grain relative overflow-hidden bg-gradient-to-br from-[#f4f8fc] to-[#dfeaf6] pb-16 pt-36 md:pb-20 md:pt-44","children":[["$","div",null,{"className":"pointer-events-none absolute -right-32 -top-32 h-[500px] w-[500px] rounded-full bg-brand/10 blur-3xl"}],["$","div",null,{"className":"relative mx-auto max-w-[1400px] px-6","children":[["$","$L11",null,{"y":10,"children":["$","nav",null,{"className":"mb-6 flex flex-wrap items-center gap-1 text-sm text-ink/55","children":[["$","$L12",null,{"href":"/","className":"hover:text-brand","children":"Etusivu"}],[["$","span","/tuotteet",{"className":"flex items-center gap-1","children":[["$","$L13",null,{"icon":{"name":"chevron-right","size":24,"node":[["path",{"d":"m9 18 6-6-6-6","key":"mthhwq"}]]},"size":14}],["$","$L12",null,{"href":"/tuotteet","className":"hover:text-brand","children":"Tuotteet"}]]}],["$","span","/tuotteet/harjakoneet",{"className":"flex items-center gap-1","children":[["$","$L13",null,{"icon":"$e:0:1:d:r:props:children:0:0:props:children:1:props:children:0:props:children:props:children:1:0:props:children:0:props:icon","size":14}],["$","$L12",null,{"href":"/tuotteet/harjakoneet","className":"hover:text-brand","children":"Harjakoneet"}]]}]]]}]}],["$","$L11",null,{"y":10,"children":["$","span",null,{"className":"text-sm font-semibold uppercase tracking-[0.25em] text-brand","children":"2 tuotetta"}]}],["$","$L14",null,{"as":"h1","text":"Harjakoneet","className":"mt-3 max-w-4xl font-display text-[clamp(3rem,7vw,6.5rem)] font-extrabold uppercase italic leading-[0.9]"}],["$","$L11",null,{"delay":0.2,"children":["$","p",null,{"className":"mt-6 max-w-2xl text-lg leading-relaxed text-ink/70","children":"Harjakoneilla puhdistustyö käy nopeasti myös hankalissa kohteissa, kuten maatiloilla, myymälöissä ja kiinteistöjen pihoilla."}]}],"$undefined"]}]]}],["$","section",null,{"className":"mx-auto max-w-[1400px] px-6 pb-28","children":["$","$L15",null,{"products":[{"sku":"K50077","slug":"k50077","name":"Lakaisukone Kränzle 1+1","model":"Lakaisukone 1+1","series":"Harjakoneet","category":"harjakoneet","image":"/images/cut/50077_11_l.webp","maxPressure":null,"flow":null,"reel":false,"features":["Keräilyastia iskunkestävää muovia","Kotelo alumiinia painevalua 40 l keräilyastia","Suuret, täyskumiset pyörät varmistavat optimaalisen voimansiirron","Pyörivä sivuharja","Sivuharja ja telaharja erittäin kulutuksenkestävää nylonia","Sivuharjan ja telaharjan portaaton korkeudensäätö","Kokonaispaino 24 kg"],"specs":[["Työskentelyleveys","670 mm"]]},{"sku":"K50079","slug":"k50079","name":"Harjakone Colly 800","model":"Harjakone Colly 800","series":"Harjakoneet","category":"harjakoneet","image":"/images/cut/50079_11.webp","maxPressure":null,"flow":null,"reel":false,"features":["Maatilat ja maatalousyritykset, myymälät ja kiinteistöiden siivouspalvelut hyötyvät puhtaaksi lakaistuista alueista","Kränzle Colly 800-harjakonetta on helppo käsitellä, se on ergonomisesti suunniteltu sekä jättää jälkeensä tehokkaita tuloskia","Lakaistut alueet ovat lähes pölyttömät, myös ongelmalliset reunat ja kulmat","Ominaisuudet","Ergonominen suunnittelu ja helppokäyttöisyys","Säädettävissä oleva työntötanko, joka takaa mukavan ja nopean lakaisutoiminnan aiheuttamatta tarpeetonta rasitusta selälle","Puhdistusjärjestelmä estää suoran kosketuksen likaan","Iskunkestävän jäteastian helppo käsittely ja tyhjennys","Taitettavat, jatkuvasti säädettävät sivuharjat","Suuret pyörät, joissa luonnonkumirenkaat optimaaliseen voimansiirtoon","Yhdistetyt kovat/pehmeät tähtimaiset harjakset","Mukava, korkeussäädettävä ohjauskahva","Tekniset tuotetiedot >>"],"specs":[]}]}]}]],[["$","script","script-0",{"src":"/kranzle-web/_next/static/chunks/27-nz5z9jp9f3.js","async":true}],["$","script","script-1",{"src":"/kranzle-web/_next/static/chunks/2jwmqxh459e5y.js","async":true}]],"$L16"]}],"p":"$@17","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"kategoria","t":"d","k":"harjakoneet","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+1:[["children",{"s":"tuotteet","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Harjakoneet | Kränzle Suomi"}],["$","meta","1",{"name":"description","content":"Harjakoneilla puhdistustyö käy nopeasti myös hankalissa kohteissa, kuten maatiloilla, myymälöissä ja kiinteistöjen pihoilla."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/kranzle-web/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1d","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$b"}},"u":"$@1f","b":"u0T2Q_CaQAbtHvSJkhGVq"}
+20:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1f:true
+b:300
+21:null
+b:C
+d:"$undefined"
+9:"$undefined"
+1e:"$undefined"
+17:"$undefined"
