@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fajankohtaista\u002F[slug]","\u002Ftuote\u002F[sku]","\u002Ftuotteet\u002F[kategoria]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
