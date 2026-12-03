@@ -1,4 +1,4 @@
-:HL["/kranzle-web/_next/static/chunks/02nk5gqm8g3j3.css","style"]
+:HL["/kranzle-web/_next/static/chunks/3-d1tsvsn3mk3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"KVMrx7Yjs5bvQoW8EZkNw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"o0H2N2x9o44tfltaSn5nt","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
